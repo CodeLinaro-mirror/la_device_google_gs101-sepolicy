@@ -1,7 +1,6 @@
 # Exynos Data Files
 #type vendor_data_file, file_type, data_file_type;
 type vendor_cbd_boot_file, file_type, data_file_type;
-type vendor_media_data_file, file_type, data_file_type;
 
 # Exynos Log Files
 type vendor_log_file, file_type, data_file_type;
@@ -31,9 +30,6 @@ type vendor_charger_debugfs, fs_type, debugfs_type;
 type vendor_votable_debugfs, fs_type, debugfs_type;
 type vendor_battery_debugfs, fs_type, debugfs_type;
 
-# Exynos sysfs
-type sysfs_ota, sysfs_type, fs_type;
-
 # Exynos Firmware
 type vendor_fw_file, vendor_file_type, file_type;
 
@@ -53,7 +49,11 @@ type sysfs_nanoapp_cmd, sysfs_type, fs_type;
 type sysfs_fingerprint, sysfs_type, fs_type;
 
 # CHRE
+type chre_data_file, file_type, data_file_type;
 type chre_socket, file_type;
+
+# BT
+type vendor_bt_data_file, file_type, data_file_type;
 
 # IOMMU
 type sysfs_iommu, sysfs_type, fs_type;
@@ -122,8 +122,6 @@ type sysfs_bcl, sysfs_type, fs_type;
 # Chosen
 type sysfs_chosen, sysfs_type, fs_type;
 
-type sysfs_spi, sysfs_type, fs_type;
-
 # Battery
 type persist_battery_file, file_type, vendor_persist_type;
 
@@ -135,9 +133,6 @@ type sysfs_memory, sysfs_type, fs_type;
 
 # bcmdhd (Broadcom FullMAC wireless cards support)
 type sysfs_bcmdhd, sysfs_type, fs_type;
-
-# Video
-type sysfs_video, sysfs_type, fs_type;
 
 # UWB vendor
 type uwb_vendor_data_file, file_type, data_file_type, app_data_file_type;
