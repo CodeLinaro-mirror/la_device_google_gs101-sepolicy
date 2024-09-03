@@ -75,6 +75,10 @@ type proc_f2fs, proc_type, fs_type;
 
 type bootdevice_sysdev, dev_type;
 
+# Storage firmware upgrade
+type ufs_firmware_update, domain;
+type ufs_firmware_update_exec, vendor_file_type, exec_type, file_type;
+
 # ZRam
 type per_boot_file, file_type, data_file_type, core_data_file_type;
 
@@ -114,10 +118,6 @@ type sysfs_chargelevel, sysfs_type, fs_type;
 
 # ODPM
 type powerstats_vendor_data_file, file_type, data_file_type;
-type sysfs_odpm, sysfs_type, fs_type;
-
-# bcl
-type sysfs_bcl, sysfs_type, fs_type;
 
 # Chosen
 type sysfs_chosen, sysfs_type, fs_type;
